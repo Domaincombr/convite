@@ -1,0 +1,93 @@
+@media (min-width:220px) and (max-width:740px){
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+
+    body{
+        width: 100vw;
+        height: 100vh;
+        /* background-color: rgb(0, 0, 0); */
+        /* background: linear-gradient(to top left,#1b506c -20%,#000 30%); */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        overflow: hidden;
+        
+    }
+    video{
+        width: 100vw;
+        height: auto;
+        /* background-color: rgb(0, 0, 0); */
+      position: absolute;
+      z-index: -7;
+        overflow: hidden;
+    }
+    audio{
+        width: 100vw;
+        height: auto;
+        /* background-color: rgb(0, 0, 0); */
+      position: absolute;
+      z-index: 4;
+        overflow: hidden;
+    }
+
+
+.conther{
+    width: 100%;
+    height: auto;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* border: 2px solid #fff; */
+    
+
+}
+
+#contador{
+        color: #000;
+        font-family: Saira Stencil One;
+        text-shadow: 0px 0px 10px #1fd7e8df,0px 0px 20px #1fd7e8df,0px 0px 30px #1fd7e8df;
+        font-size: 70px;
+}
+.conther > p{
+    color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-bottom: 17px;
+    text-shadow: 0px 0px 20px #ffff ,0px 0px 20px #ffffff ,0px 0px 30px #ffffff;
+}
+
+
+    /* From Uiverse.io by ShrinilDhorda */ 
+.btn {
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  border: none;
+  outline: none;
+  border-radius: 30rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  background-color: rgba(0, 0, 0, 0.942);
+  color: rgb(234, 234, 234);
+  font-weight: 700;
+  transition: 0.6s;
+  box-shadow: 0px 0px 60px #1c7fb4;
+  -webkit-box-reflect: below 10px linear-gradient(to bottom, rgba(0,0,0,0.0), rgba(0, 0, 0, 0.703));
+
+}
+
+.btn:active {
+  scale: 0.92;
+}
+
+.btn:hover {
+  background: rgb(2,29,78);
+  background: linear-gradient(270deg, rgba(2, 29, 78, 0.681) 0%, #1fd7e8df 60%);
+  color: rgb(4, 4, 38);
+}
+}

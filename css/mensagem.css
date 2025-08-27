@@ -1,0 +1,94 @@
+@media (min-width:320px) and (max-width:740px){
+
+
+    body{
+        width: 100vw;
+        height: 100vh;
+           /* background: linear-gradient(to bottom left,#ffff 0%,#1b506c 90%); */
+            overflow-x: hidden;
+           
+    }
+    .campor_msg{
+        width: 100%;
+        height: auto;
+        min-height: 300px;
+        /* border: 2px solid red; */
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+        padding: 10px; 
+        overflow-x: hidden;
+    }
+
+    #div_imag{
+        width: 200px;
+        height: 200px;
+        background-image: url(../logo/Post\ spectro.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        /* border: 2px solid red; */
+    }
+
+
+    h2{
+        font-family: Lato;
+        font-size: 19px;
+        color: rgba(7, 111, 214, 0.886);
+        text-align: center;
+        margin-bottom: 20px;
+       
+    }
+
+
+    h3{
+        color: gray;
+        font-size: 17px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 100;
+        text-align: center;
+        word-break: break-all;
+    }
+
+
+    ul{
+        margin-top: 15px;
+        width: 100%;
+        height: auto;
+        padding-left: 20px;
+    }
+    ul >li{
+         color: gray;
+        font-size: 17px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .div_org{
+        width: 100%;
+        height: auto;
+        min-height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .div_org > a{
+        width: 50%;
+        height: 50px;
+        /* background: linear-gradient();     */
+        background-color: rgba(7, 111, 214, 0.886);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        font-weight: 300;
+        text-decoration: none;
+        margin-top: 10px;
+        border-radius: 20px 0px 20px 0px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        letter-spacing: 5px;
+    }
+}
